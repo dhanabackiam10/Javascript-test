@@ -1,0 +1,106 @@
+// variables
+
+let Name = 'Dhanavishal'
+console.log('Name is :' + Name)
+
+let age = 18
+console.log('age is :' + age)
+
+let city = 'Chennai'
+console.log('city is :' + city)
+
+// contraints
+
+let AgeMoreThan_20
+
+ if (age > 20)
+{
+    AgeMoreThan_20 = true
+}
+ else if (age = 20)
+{
+    AgeMoreThan_20 = true
+}
+ else
+{
+    AgeMoreThan_20 = false
+}
+
+console.log('Age More Than 20 : '+ AgeMoreThan_20)
+
+
+let AgeMoreThan20 = (age > 20)? true : false
+console.log('Age More Than 20 : '+ AgeMoreThan_20)
+
+
+console.log(a);
+    var a = 10;
+//1 . print multible values using all loops
+
+//using FOR OF
+
+console.log("....FOR OF....")
+
+var arr = ["dhana","vishal","prayag sasthik",10,19,10.19]
+for (const values of arr) {
+    console.log(values)    
+}
+
+console.log("....FOR OF or USING FOR LOOP....")
+
+for(let n = 0 ; n < arr.length ; n ++){
+    console.log(arr[n])
+}
+
+//2 .while iterationg a values check whether same name is available or not ex ; 'tej == 'tej' stope the execution
+
+console.log("....FOR....")
+
+var a =['vaishu','vaishali','ravi deja','devi','Anusha']
+
+for (const elem of a) 
+    {
+    if(elem == 'ravi deja')
+        console.log(elem)
+    
+}
+//or
+console.log("............................")
+var a =['vaishu','vaishali','ravi deja','devi','Anusha']
+for (const elem of a) {
+    if(elem == 'ravi deja'){
+        break
+    }
+  console.log(elem)  
+}
+
+
+//or
+console.log("............................")
+var a =['vaishu','vaishali','ravi deja','devi','Anusha']
+for (const elem of a) {
+    if(elem == 'ravi deja'){
+     continue
+    }
+   console.log(elem) 
+}
+
+
+//5 .check whether a.name == 'name' same means print name with roale
+var obj =[
+    {name:'vaishu',role:'dev'},
+    {name:'vaishali',role:'eng'},
+    {name:'ravi deja',role:'testing'},
+    {name:'devi',role:'eng'},
+    {name:'Anusha',role:'dev'},
+    {name:'dhana',role:'tester'}]
+
+    for (const key in obj) {
+    //console.log(key)
+    //console.log(obj[key])
+    console.log(key + " : " + obj[key])
+    
+}
+
+
+
